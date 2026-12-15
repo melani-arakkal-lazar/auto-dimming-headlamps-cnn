@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+*.keras
+accuracy.png
+data/
