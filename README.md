@@ -1,24 +1,36 @@
-# Auto-Dimming Headlamps for Cars (CNN)
+<p align="center"><img src="assets/banner.svg" alt="Auto-dimming headlamps" width="100%"></p>
 
-A deep-learning headlamp system that detects oncoming vehicles with a CNN and automatically dims, steers and adjusts headlamp brightness.
+> A deep-learning headlamp system that detects oncoming vehicles with a CNN and automatically dims, steers and adjusts headlamp brightness.
 
-## Goal
+## 🌙 The problem
 Reduce glare for oncoming drivers and improve night-time visibility without manual switching.
 
-## Methods
+## 🔦 How it works
+
+```mermaid
+stateDiagram-v2
+    [*] --> HighBeam
+    HighBeam --> LowBeam: CNN sees oncoming car (p ≥ 0.7)
+    LowBeam --> HighBeam: road clear (p ≤ 0.3) for 1 s
+    note right of LowBeam
+        Beam swivels with steering (max ±15°)
+        Brightness grows with GPS speed
+    end note
+```
+
 - 13-layer CNN (convolution, pooling, dropout and dense layers; ReLU and softmax) for oncoming-vehicle detection from camera images
 - Image preprocessing, train/validation split and accuracy visualisation
 - Automatic dimming when an oncoming vehicle is detected
 - Headlamp direction following the steering angle
 - Speed-dependent brightness based on GPS speed
 
-## Tools
+## 🧰 Stack
 Python · TensorFlow · pandas · Matplotlib · seaborn
 
-## Results from the original project
+## 📊 Results from the original project
 - 95.7% validation accuracy for oncoming-vehicle detection
 
-## Code
+## 💻 Code
 A clean reimplementation (2026) of the method above, written with AI assistance. It is not the originally submitted code, and the accuracy above comes from the original project, not from this code. The original dataset is not included.
 
 ```
