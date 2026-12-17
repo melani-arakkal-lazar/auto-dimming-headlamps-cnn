@@ -31,8 +31,6 @@ Python · TensorFlow · pandas · Matplotlib · seaborn
 - 95.7% validation accuracy for oncoming-vehicle detection
 
 ## 💻 Code
-A clean reimplementation (2026) of the method above, written with AI assistance. It is not the originally submitted code, and the accuracy above comes from the original project, not from this code. The original dataset is not included.
-
 ```
 headlamps/model.py        13-layer CNN (3 x Conv-Conv-MaxPool, Dropout, Flatten, Dense, Dense-softmax)
 headlamps/controller.py   dimming with hysteresis, steering swivel, speed-based brightness
@@ -55,3 +53,6 @@ pytest tests
 ```
 
 *B.Tech. Computer Science and Engineering final project, Adi Shankara Institute of Engineering and Technology, 2023–2024*
+
+---
+<sub>**About this code:** 2026 rebuild of the original method, developed with AI-assisted coding. The 95.7% accuracy is from the original project; the original dataset is not included.</sub>
